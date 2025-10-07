@@ -1,0 +1,188 @@
+*{
+    margin:0px;
+    padding:0px;
+    /* background-image: linear-gradient(to top,#fed6e3,rgb(250, 230, 191),#a8edea); */
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding:0;
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(to top,#fed6e3,rgb(250, 230, 191),#a8edea);
+    
+}
+ 
+ label{
+    position: fixed;
+    height: 50px;
+    width:150px;
+    border-radius: 25px;
+    border: 1px solid rgb(63, 62, 62);
+    background-image: linear-gradient(to top,rgba(254, 214, 227,0),rgba(250, 230, 191,0),rgba(168, 237, 234,0.1));
+    box-shadow: 1px 2px 2px rgba(239, 238, 238,0.1);
+    background-color: black;
+
+ }
+ input{
+    border-radius: 50%;
+    border-radius: 25px;
+    opacity: 0;
+
+
+}
+#circle{
+    height: 49px;
+    width:50px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(55, 55, 55,0.55);
+    padding: 0;
+    margin: 0;
+    background-image: linear-gradient(to top,rgba(254, 214, 227,0),rgba(250, 230, 191,0),rgba(168, 237, 234,0.1));
+    transition: transform 1s ease-in-out;
+    background-color: rgb(116, 116, 116);
+     cursor: pointer;
+}
+
+input:checked + label #circle{
+    transform:translateX(100px);
+    background-color: white;
+}
+
+.buter{
+    margin-top: 600px;
+     background-image: linear-gradient(to top,rgba(254, 214, 227,0),rgba(168, 237, 234,0));
+}
+
+ #one{
+   font-size: 50px;
+   margin-left: 20px;
+   margin-right: 50px;
+   opacity: 0;
+   animation: flower 3.5s 1s linear infinite forwards;
+}
+#two{
+    font-size: 30px;
+   margin-left: 20px;
+   margin-right: 50px;
+   opacity: 0;
+   animation: flower 6.5s 2s linear infinite forwards;
+}
+#three{
+    font-size: 40px;
+   margin-left: 20px;
+   margin-right: 50px;
+   opacity: 0;
+   animation: flower 7.5s 1.5s linear infinite forwards;
+}
+#four{
+    font-size: 45px;
+   margin-left: 20px;
+   margin-right: 50px;
+   opacity: 0;
+   animation: flower 4s 3.51s linear infinite forwards;
+}
+
+#five{
+    font-size: 30px;
+   margin-left: 20px;
+   margin-right: 50px;
+   opacity: 0;
+   animation: flower 6.5s 4.1s linear infinite forwards;
+}
+#six{
+    font-size: 25px;
+   margin-left: 20px;
+   margin-right: 50px;
+   opacity: 0;
+   animation: flower 3.5s 2.1s linear infinite forwards;
+
+}
+#seven{
+    font-size: 55px;
+   margin-left: 20px;
+   margin-right: 50px;
+   opacity: 0;
+   animation: flower 3.7s 1.57s linear infinite forwards;
+}
+#eight{
+    font-size: 35px;
+   margin-left: 20px;
+   margin-right: 50px;
+   opacity: 0;
+   transition: transform 2s ease-in;
+   animation: flower 5.7s 2.1s linear infinite forwards;
+}
+#nine{
+    font-size: 25px;
+    margin-right: 20px;
+    opacity: 0;
+    animation: flower 4s 3.1s linear infinite forwards;
+}
+
+@keyframes  flower{
+    0%{
+     transform: translateY(0px) rotate(0deg);
+     opacity:0
+    }
+    50%{
+     transform: translateY(-200px) rotate(180deg);
+     opacity: 0.85;
+    }
+    100%{
+        transform: translateY(-570px) rotate(360deg);
+     opacity: 0.35;
+    }
+}
+
+h1{
+     background-image: linear-gradient(to top,rgba(254, 214, 227,0),rgba(250, 230, 191,0),rgba(168, 237, 234,0));
+     font-size: 25px;
+     height: 20px;
+     width:100%;
+    position: absolute;
+    top:20px;
+    animation: heading 1s linear 1 normal;
+}
+
+@keyframes heading {
+    0%{
+        font-size: 0px;
+        opacity: 0;
+    }
+    50%{
+        font-size: 15px;
+        opacity: 0.1;
+    }
+    100%{
+        font-size: 25px;
+        opacity: 1;
+    }
+}
+.Head{
+    opacity:0.75;
+     font-size: 15px;
+}
+
+
+.Head1{
+    opacity:0.75;
+     font-size: 15px;
+}
+.Head2{
+     opacity:0.75;
+     font-size: 15px;
+}
+.Head3{
+     opacity:0.75;
+     font-size: 15px;
+     
+}
+/* 
+@media(max-width:390px){
+    body{
+        height: 100vh;
+    }
+} */
