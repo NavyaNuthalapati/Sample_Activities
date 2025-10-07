@@ -19,3 +19,6 @@ Smooth background and element color transitions.
 Interactive buttons to toggle Nature's beauty.
 
 Visually appealing.
+
+# Sample_Activities
+These are the Tasks that i practice in free time using chatgpt from basics....!!.
