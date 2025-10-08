@@ -1,0 +1,154 @@
+*{
+    margin: 0px;
+    padding:0px;
+    
+}
+body{
+    /* height: 100vh;
+    width:100%;
+    display:flex;
+    justify-content: space-around;
+    align-items: end; */
+    background-image: linear-gradient(to top,#0c355e,#0a76a7,#2EC4B6,rgb(242, 222, 186));
+}
+#bubble-container{
+    height: 100vh;
+    width:100%;
+    display:flex;
+    justify-content: space-around;
+    align-items: end;
+}
+.bubble1{
+ font-size: 50px;
+ background-color: rgba(255, 255, 255,0);
+ animation: Bubble 12s 0.1s infinite linear normal;
+ opacity: 0;
+ cursor: pointer;
+}
+.bubble2{
+ font-size: 28px;
+ background-color: rgba(255, 255, 255,0);
+ animation: Bubble 10s 1s infinite  linear normal;
+ opacity: 0;
+  cursor: pointer;
+}
+.bubble3{
+ font-size: 35px;
+ background-color: rgba(255, 255, 255,0);
+ animation: Bubble 12s 0.5s infinite  linear normal;
+ opacity: 0;
+ cursor: pointer;
+}
+.bubble4{
+ font-size: 50px;
+ background-color: rgba(255, 255, 255,0);
+ animation: Bubble 13.5s 2s infinite  linear normal;
+ opacity: 0;
+ cursor: pointer;
+}
+.bubble5{
+ font-size: 20px;
+ background-color: rgba(255, 255, 255,0);
+ animation: Bubble 13s 1.5s infinite  linear normal;
+ opacity: 0;
+ cursor: pointer;
+}
+.bubble6{
+ font-size: 50px;
+ background-color: rgba(255, 255, 255,0);
+ animation: Bubble 13s 2.5s infinite  linear normal;
+ opacity: 0;
+ cursor: pointer;
+}
+.bubble7{
+ font-size: 20px;
+ background-color: rgba(255, 255, 255,0);
+ animation: Bubble 11.5s 1.5s infinite  linear normal;
+ opacity: 0;
+ cursor: pointer;
+}
+.bubble8{
+ font-size: 30px;
+ background-color: rgba(255, 255, 255,0);
+ animation: Bubble 12s 2s infinite  linear normal;
+ opacity: 0;
+ cursor: pointer;
+}
+
+@keyframes Bubble {
+    0%{
+        transition: transform 3s linear;
+        opacity: 0;
+        transform: translateY(0px) rotate(90deg);
+    }
+    50%{
+        transition: transform 5s linear;
+        transform: translateY(-200px) rotate(180deg);
+        opacity: 0.3;
+    }
+    100%{
+        transition: transform 4s linear;
+        transform: translateY(-500px) rotate(360deg);
+        opacity: 0.65;
+    }
+}
+
+.bubble1:hover{
+    opacity: 1;
+    font-size: 52px;
+}
+.bubble2:hover{
+    opacity: 1;
+    font-size: 30px;
+}
+.bubble3:hover{
+    opacity: 1;
+    font-size: 37px;
+}
+.bubble4:hover{
+    opacity: 1;
+    font-size: 51px;
+}
+.bubble5:hover{
+    opacity: 1;
+    font-size: 22px;
+}
+.bubble6:hover{
+    opacity: 1;
+    font-size: 52px;
+}
+.bubble7:hover{
+    opacity: 1;
+    font-size: 22px;
+}
+.bubble8:hover{
+    opacity: 1;
+    font-size: 32px;
+}
+
+h1{
+    height: 10px;
+    width: 100%;
+    position: fixed;
+    font-family: "Licorice", cursive;
+    color:rgba(19, 19, 19, 0.75);
+    font-size: 50px;
+    text-align: center;
+    animation: heading 2s linear 0.2s 1 alternate;
+    opacity: 0.8;
+}
+
+@keyframes heading {
+    0%{
+        font-size: 0px;
+        opacity: 0.1;
+    }
+    50%{
+        font-size: 20px;
+        opacity: 0.5;
+    }
+    100%{
+        font-size: 50px;
+        opacity: 0.8;
+    }
+}
