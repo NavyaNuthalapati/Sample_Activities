@@ -4,11 +4,6 @@
     
 }
 body{
-    /* height: 100vh;
-    width:100%;
-    display:flex;
-    justify-content: space-around;
-    align-items: end; */
     background-image: linear-gradient(to top,#0c355e,#0a76a7,#2EC4B6,rgb(242, 222, 186));
 }
 #bubble-container{
@@ -136,19 +131,8 @@ h1{
     text-align: center;
     animation: heading 2s linear 0.2s 1 alternate;
     opacity: 0.8;
+    margin:0px;
+    padding:0px;
+    /* background-image: linear-gradient(to top,#fed6e3,rgb(250, 230, 191),#a8edea); */
 }
 
-@keyframes heading {
-    0%{
-        font-size: 0px;
-        opacity: 0.1;
-    }
-    50%{
-        font-size: 20px;
-        opacity: 0.5;
-    }
-    100%{
-        font-size: 50px;
-        opacity: 0.8;
-    }
-}
